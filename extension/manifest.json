@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "Blood Syntax for GitHub and Forgejo",
-  "description": "Highlight Blood source files and diffs on GitHub and your saved Forgejo instances.",
-  "version": "1.1.0",
+  "description": "Highlight Blood files and diffs on GitHub and Forgejo. Include Blood in public GitHub repository language charts.",
+  "version": "1.2.2",
   "minimum_chrome_version": "105",
   "action": { "default_popup": "popup.html", "default_title": "Blood Syntax" },
   "permissions": ["storage", "scripting"],
@@ -17,8 +17,8 @@
   "content_scripts": [
     {
       "matches": ["https://github.com/*"],
-      "js": ["blood.js", "highlight.js"],
-      "css": ["syntax.css"]
+      "js": ["blood.js", "highlight.js", "languages.js"],
+      "css": ["syntax.css", "languages.css"]
     }
   ]
 }
